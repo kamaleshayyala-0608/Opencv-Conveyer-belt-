@@ -1,0 +1,11 @@
+=== 1. COUNT ===
+ground truth 26  |  system 26  |  error +0
+=== 3. BELT SPEED ===
+MAE all frames: 0.31 cm/s  (median 0.26, 95th pct 0.73)
+  steady (v>20)     : MAE 0.34 cm/s over 52.0s
+  slow (0.5<v<=20)  : MAE 0.30 cm/s over 11.4s
+  stopped (v=0)     : MAE 0.02 cm/s over 4.5s
+  stop detection: 100% of true-stopped frames flagged STOPPED; 0.1% false STOPPED while moving
+=== 2. OBJECT SPEED (at count line) ===
+matched 26/26 objects | missed 0 | false events 0
+speed error: MAE 0.50 cm/s, bias -0.09, max 2.95
